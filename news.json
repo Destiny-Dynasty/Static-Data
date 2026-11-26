@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "items": [
     {
-      "id": "launcher-2026-10",
-      "caption": "Destiny Launcher 1.0.0 ya está disponible: tu nueva puerta a Destiny Dynasty.",
-      "imageUrl": "images/nuevo-launcher-v1.jpg",
-      "linkUrl": "https://destiny-dynasty.github.io/novedades/nuevo-launcher/",
+      "id": "launcher-linux-2026-11",
+      "caption": "Destiny Launcher ya está disponible en Linux. ¡Empieza tu aventura en Destiny Dynasty!",
+      "imageUrl": "images/launcher-linux-v1.jpg",
+      "linkUrl": "https://destiny-dynasty.github.io/novedades/launcher-linux/",
       "enabled": true,
-      "webImageUrl": "images/portal-destiny.webp"
+      "webImageUrl": "images/launcher-linux-web-v1.jpg"
     },
     {
       "id": "nuevo-comienzo-2026-10",

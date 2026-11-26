@@ -1,5 +1,18 @@
 # Portadas de octubre de 2026
 
+## Lanzamiento de Linux · noviembre de 2026
+
+`launcher-linux-v1.jpg` es la portada del anuncio de Linux, generada con imagegen
+integrado a partir de `nuevo-launcher-v1.jpg` y `nuevo-comienzo-v1.jpg` como
+referencias de estilo. Mantiene el formato 1568 × 700, los negros y dorados,
+el emblema del árbol y la ambientación medieval. El titular es «AHORA EN LINUX»
+y Tux identifica la nueva plataforma. La interfaz ilustrada es una composición
+promocional con datos de demostración, no una captura del servidor.
+
+`launcher-linux-web-v1.jpg` es la variante generada sin el titular y el emblema
+editoriales del lado izquierdo; conserva la misma escena para las tarjetas de la web.
+Ambas se distribuyen como JPEG optimizados con nombres nuevos para renovar la caché.
+
 Las portadas `nuevo-launcher-v1.jpg`, `nuevo-comienzo-v1.jpg` y `rpg-en-desarrollo-v1.jpg` se generaron con la herramienta integrada imagegen para Destiny Dynasty, usando recursos y referencias facilitados por el equipo.
 
 - **Nuevo launcher:** composición promocional basada en una vista previa actualizada del launcher con el carrusel oculto para evitar la repetición de la propia portada.
