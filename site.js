@@ -1,14 +1,25 @@
 /* El mismo feed alimenta la web y el launcher. */
-const serverAddress = 'destinydynasty.tatnikhost.net';
+let serverAddress = 'destinydynasty.tatnik.host';
+if (document.querySelector('[data-copy-ip]')) {
+  fetch('/launcher/server.json', { cache: 'no-cache', signal: AbortSignal.timeout(5000) })
+    .then(response => response.json())
+    .then(({ address, port }) => {
+      if (typeof address !== 'string' || !/^[a-z0-9.-]+$/i.test(address) || !Number.isInteger(port) || port < 1 || port > 65535) return;
+      serverAddress = port === 25565 ? address : address + ':' + port;
+      document.querySelectorAll('[data-copy-ip]').forEach(button => {
+        if (button.firstChild?.nodeType === Node.TEXT_NODE) button.firstChild.textContent = serverAddress + ' ';
+      });
+    }).catch(() => {});
+}
 document.querySelectorAll('[data-copy-ip]').forEach(button => {
-  const original = button.innerHTML;
+  const original = button.cloneNode(true);
   button.addEventListener('click', async () => {
     const feedback = document.getElementById('copy-feedback');
     try {
       await navigator.clipboard.writeText(serverAddress);
       feedback.textContent = 'Dirección copiada. ¡Nos vemos dentro!';
       button.textContent = '¡Dirección copiada!';
-      window.setTimeout(() => { button.innerHTML = original; }, 2500);
+      window.setTimeout(() => { original.firstChild.textContent = serverAddress + ' '; button.replaceChildren(...original.cloneNode(true).childNodes); }, 2500);
     } catch {
       feedback.textContent = `Copia esta dirección: ${serverAddress}`;
       button.textContent = serverAddress;
