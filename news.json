@@ -5,7 +5,7 @@
       "id": "launcher-linux-2026-11",
       "caption": "Destiny Launcher ya está disponible en Linux. ¡Empieza tu aventura en Destiny Dynasty!",
       "imageUrl": "images/launcher-linux-v1.jpg",
-      "linkUrl": "https://destiny-dynasty.github.io/novedades/launcher-linux/",
+      "linkUrl": "https://data.destinydynasty.site/novedades/launcher-linux/",
       "enabled": true,
       "webImageUrl": "images/launcher-linux-web-v1.jpg"
     },
@@ -13,7 +13,7 @@
       "id": "nuevo-comienzo-2026-10",
       "caption": "Próximo reinicio de mundo y nivel. Conservaremos estructuras y objetos compatibles.",
       "imageUrl": "images/nuevo-comienzo-v1.jpg",
-      "linkUrl": "https://destiny-dynasty.github.io/novedades/nuevo-comienzo/",
+      "linkUrl": "https://data.destinydynasty.site/novedades/nuevo-comienzo/",
       "enabled": true,
       "webImageUrl": "images/valle-destiny.webp"
     },
@@ -21,7 +21,7 @@
       "id": "rpg-desarrollo-2026-10",
       "caption": "Un nuevo RPG en desarrollo: misiones, habilidades y una aventura más profunda.",
       "imageUrl": "images/rpg-en-desarrollo-v1.jpg",
-      "linkUrl": "https://destiny-dynasty.github.io/novedades/rpg-en-desarrollo/",
+      "linkUrl": "https://data.destinydynasty.site/novedades/rpg-en-desarrollo/",
       "enabled": true,
       "webImageUrl": "images/reino-destiny.jpg"
     }
