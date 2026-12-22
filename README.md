@@ -1,6 +1,6 @@
 # Web de Destiny Dynasty
 
-Web principal: https://destiny-dynasty.github.io/
+Recursos públicos en https://data.destinydynasty.site/
 
 ## Rutas
 - `/`: portada real, sin redirección.
@@ -13,7 +13,7 @@ Web principal: https://destiny-dynasty.github.io/
 Cada página es un directorio con index.html; las URL públicas no llevan extensión.
 
 ## Repositorios
-Este repositorio reúne la web, los artículos, las imágenes y el feed del launcher. La única fuente editorial es `news.json`, publicada en https://destiny-dynasty.github.io/news.json. No hay copias del feed ni otro repositorio necesario para publicar novedades.
+Este repositorio reúne la web, los artículos, las imágenes y el feed del launcher. La única fuente editorial es `news.json`, publicada en https://data.destinydynasty.site/news.json. No hay copias del feed ni otro repositorio necesario para publicar novedades.
 
 ## Publicar novedades
 1. Subir el banner a `images/` con un nombre nuevo.
@@ -31,3 +31,20 @@ Publicación: GitHub Pages sirve la raíz de main. Validar con node tools/check-
 
 ## Descarga del launcher
 La página `descargar/index.html` enlaza directamente al instalador `DestinyLauncherSetup.exe` de la release v1.0.0. El enlace funciona sin JavaScript ni consultas a la API. Al publicar una nueva versión, actualizar allí el enlace, la versión y el tamaño.
+
+
+## Conexión del launcher
+
+El archivo público [launcher/server.json](launcher/server.json) gestiona el destino de Minecraft para Windows y Linux. El botón de copiar de esta web también consulta ese archivo. No incluyas contraseñas ni claves.
+
+| Campo | Uso |
+| --- | --- |
+| `schemaVersion` | Mantén el valor 1. |
+| `address` | Dominio público sin protocolo, ruta ni puerto, o una IPv4 pública. |
+| `port` | Usa 25565 con un dominio que tenga registro SRV de Minecraft. Para conexión directa especifica el puerto real. |
+| `autoJoinEnabled` | Con `false`, los jugadores entran al menú incluso si activaron la conexión automática. |
+| `maintenance` | Con `true`, el launcher indica mantenimiento y omite la conexión automática. |
+
+La configuración se reutiliza durante cinco minutos. Si falla Pages, el launcher intenta leer la misma ruta en GitHub Raw. Si tampoco está disponible, admite la copia local válida durante un máximo de 24 horas. Sin datos válidos, Minecraft abre su menú.
+
+El archivo `CNAME` conecta GitHub Pages con `data.destinydynasty.site`. Consérvalo al publicar el contenido.
