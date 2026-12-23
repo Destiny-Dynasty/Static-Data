@@ -2,28 +2,33 @@
   "schemaVersion": 1,
   "items": [
     {
-      "id": "launcher-linux-2026-11",
-      "caption": "Destiny Launcher ya está disponible en Linux. ¡Empieza tu aventura en Destiny Dynasty!",
-      "imageUrl": "images/launcher-linux-v1.jpg",
-      "linkUrl": "https://data.destinydynasty.site/novedades/launcher-linux/",
+      "id": "launcher-2026-10",
+      "caption": "Nuevo launcher: una nueva puerta a Destiny Dynasty.",
+      "imageUrl": "images/nuevo-launcher-v1.jpg",
       "enabled": true,
-      "webImageUrl": "images/launcher-linux-web-v1.jpg"
+      "linkUrl": "https://destinydynasty.site/novedades/nuevo-launcher/",
+      "title": "Una nueva puerta a Destiny Dynasty",
+      "content": "El launcher oficial ya está disponible.\n\nDestiny Launcher estrena una interfaz propia, con la identidad oscura y dorada del servidor y acceso directo a lo que necesitas para jugar.\n\nInstala o actualiza tu modpack, elige entre Destiny y Destiny Lite y administra tus perfiles locales desde el mismo lugar. Los ajustes del juego y las novedades del servidor quedan a mano, sin salir del launcher.\n\nDestiny Launcher 1.0.0 ya está disponible para Windows de 64 bits. Descarga el instalador oficial y empieza tu aventura."
     },
     {
       "id": "nuevo-comienzo-2026-10",
       "caption": "Próximo reinicio de mundo y nivel. Conservaremos estructuras y objetos compatibles.",
       "imageUrl": "images/nuevo-comienzo-v1.jpg",
-      "linkUrl": "https://data.destinydynasty.site/novedades/nuevo-comienzo/",
+      "linkUrl": "https://destinydynasty.site/novedades/nuevo-comienzo/",
       "enabled": true,
-      "webImageUrl": "images/valle-destiny.webp"
+      "webImageUrl": "images/valle-destiny.webp",
+      "title": "Un nuevo comienzo para nuestro mundo",
+      "content": "Una nueva etapa de nuestro mundo.\n\nSe aproxima un reinicio de mundo y de nivel. Volveremos a empezar desde cero en un mundo limpio, acompañado de muchos cambios en los mods.\n\nNo dejaremos atrás todas nuestras construcciones: las estructuras del mundo antiguo se trasladarán al nuevo.\n\nSe conservarán los objetos que ya hayas conseguido y que pertenezcan a mods que continúen en el modpack. Los objetos de mods que se retiren no podrán conservarse.\n\nTodavía no anunciamos una fecha. Esta portada es una ilustración del cambio que estamos preparando."
     },
     {
       "id": "rpg-desarrollo-2026-10",
       "caption": "Un nuevo RPG en desarrollo: misiones, habilidades y una aventura más profunda.",
       "imageUrl": "images/rpg-en-desarrollo-v1.jpg",
-      "linkUrl": "https://data.destinydynasty.site/novedades/rpg-en-desarrollo/",
+      "linkUrl": "https://destinydynasty.site/novedades/rpg-en-desarrollo/",
       "enabled": true,
-      "webImageUrl": "images/reino-destiny.jpg"
+      "webImageUrl": "images/reino-destiny.jpg",
+      "title": "Forja tu próxima leyenda",
+      "content": "Un RPG propio está tomando forma.\n\nEstamos desarrollando un sistema RPG integral para Destiny Dynasty: una aventura más profunda, con misiones, habilidades y mecánicas que den personalidad a tu forma de jugar.\n\nLa idea es conectar progresión, combate y exploración en una experiencia propia del servidor. Las misiones y las habilidades que estamos probando son parte de ese trabajo.\n\nEl sistema sigue en desarrollo. Los ejemplos y las mecánicas pueden cambiar mientras avanzamos; aún no hay fecha de lanzamiento.\n\nLa portada es arte conceptual inspirado en las pruebas del sistema, no una captura de una versión terminada."
     }
   ]
 }

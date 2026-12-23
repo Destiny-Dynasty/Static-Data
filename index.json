@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "news": "https://data.destinydynasty.site/news.json",
+  "server": "https://data.destinydynasty.site/launcher/server.json"
+}

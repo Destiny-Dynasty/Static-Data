@@ -1,41 +1,22 @@
-# Web de Destiny Dynasty
+# Datos públicos de Destiny Dynasty
 
-Recursos públicos en https://data.destinydynasty.site/
+GitHub Pages sirve los archivos de la rama principal. Conserva CNAME y .nojekyll. La web y los artículos se publican en [Destiny Dynasty](https://destinydynasty.site/novedades/).
 
-## Rutas
-- `/`: portada real, sin redirección.
-- `/descargar/`: descarga oficial de Destiny Launcher para Windows.
-- `/novedades/`: todas las novedades.
-- `/legal/`: índice legal.
-- `/legal/condiciones/` y `/legal/privacidad/`: documentos legales.
-- `/novedades/<noticia>/`: artículos.
-
-Cada página es un directorio con index.html; las URL públicas no llevan extensión.
-
-## Repositorios
-Este repositorio reúne la web, los artículos, las imágenes y el feed del launcher. La única fuente editorial es `news.json`, publicada en https://data.destinydynasty.site/news.json. No hay copias del feed ni otro repositorio necesario para publicar novedades.
+- [index.json](https://data.destinydynasty.site/index.json) contiene el directorio de recursos.
+- [news.json](https://data.destinydynasty.site/news.json) alimenta el carrusel del launcher.
+- [launcher/server.json](https://data.destinydynasty.site/launcher/server.json) configura la conexión.
+- La carpeta images contiene las portadas y recursos compartidos.
 
 ## Publicar novedades
-1. Subir el banner a `images/` con un nombre nuevo.
-2. Añadir o editar una entrada en `news.json`: id único, caption de hasta 90 caracteres, imageUrl relativo al feed, linkUrl HTTPS a la noticia y enabled booleano opcional.
-El campo opcional `webImageUrl` permite usar una ilustración sin texto en las tarjetas de la web; el launcher sigue mostrando `imageUrl`.
 
-3. Crear el artículo en `novedades/<nombre>/index.html` y enlazar su URL sin extensión.
-4. Ejecutar `node tools/check-site.mjs` y publicar en main. Web y launcher leen el mismo feed; se muestran hasta ocho noticias activas. `enabled: false` o retirar la entrada la oculta; `items: []` vacía el carrusel.
-
-Los archivos del modpack y las cuentas de los jugadores no pertenecen a este repositorio.
-
-Destiny-Launcher, Modpack y Modpack-Lite siguen manteniendo sus responsabilidades independientes.
-
-Publicación: GitHub Pages sirve la raíz de main. Validar con node tools/check-site.mjs y node --check site.js antes de publicar.
-
-## Descarga del launcher
-La página `descargar/index.html` enlaza directamente al instalador `DestinyLauncherSetup.exe` de la release v1.0.0. El enlace funciona sin JavaScript ni consultas a la API. Al publicar una nueva versión, actualizar allí el enlace, la versión y el tamaño.
-
+1. Publica el artículo en la web principal y comprueba la URL final.
+2. Sube la portada a images con un nombre nuevo para evitar copias antiguas en caché.
+3. Añade la entrada a items en orden de presentación. Usa un id único y estable, caption de hasta 90 caracteres, imageUrl relativa al feed, linkUrl del artículo y enabled booleano. Actualiza también title y content en texto plano al editar el artículo. webImageUrl es opcional.
+4. Ejecuta node tools/check-data.mjs antes de publicar en main. El launcher muestra hasta ocho entradas activas y abre los enlaces en el navegador. Usa enabled=false para ocultar una entrada o una lista vacía para vaciar el carrusel.
 
 ## Conexión del launcher
 
-El archivo público [launcher/server.json](launcher/server.json) gestiona el destino de Minecraft para Windows y Linux. El botón de copiar de esta web también consulta ese archivo. No incluyas contraseñas ni claves.
+El archivo público [launcher/server.json](launcher/server.json) gestiona el destino de Minecraft para Windows y Linux. No incluyas contraseñas ni claves.
 
 | Campo | Uso |
 | --- | --- |
