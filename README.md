@@ -29,3 +29,11 @@ El archivo público [launcher/server.json](launcher/server.json) gestiona el des
 La configuración se reutiliza durante cinco minutos. Si falla Pages, el launcher intenta leer la misma ruta en GitHub Raw. Si tampoco está disponible, admite la copia local válida durante un máximo de 24 horas. Sin datos válidos, Minecraft abre su menú.
 
 El archivo `CNAME` conecta GitHub Pages con `data.destinydynasty.site`. Consérvalo al publicar el contenido.
+
+## Pantallas de carga de Destiny UI
+
+[launcher/loading.json](launcher/loading.json) contiene los consejos en español e inglés. Se pueden actualizar sin publicar otro JAR. Conserva `schemaVersion` en 1. Usa de 1 a 80 entradas en `tips`, con `es` y `en` en texto sencillo de hasta 160 caracteres por idioma. Mantén el JSON por debajo de 48 KiB.
+
+La lista `images` admite hasta 24 fondos. Usa rutas relativas como `images/loading/molino-v1.jpg`. Las imágenes deben ser JPEG horizontales, de hasta 1920 × 1080 y 1 MiB. Usa letras minúsculas, números, guiones y guiones bajos en el nombre. Sube el archivo antes de apuntar a él y cambia el nombre cuando cambie la imagen.
+
+Para asociar un consejo a un fondo concreto, añade `"image": "images/loading/galeria-v1.jpg"` a ese consejo. La ruta debe estar en `images`. Si omites `image`, se elige un fondo aleatorio. El cliente conserva recursos locales para los fallos de red. Este catálogo es independiente de la dirección del servidor y del mantenimiento.

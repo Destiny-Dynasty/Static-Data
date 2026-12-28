@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "images": [
+    "images/loading/fresno-v1.jpg",
+    "images/loading/galeria-v1.jpg",
+    "images/loading/molino-v1.jpg"
+  ],
+  "tips": [
+    {
+      "es": "Si activaste «No mostrar de nuevo», puedes cambiar de personaje desde el menú de pausa.",
+      "en": "If you selected “Don’t show again”, you can still switch characters from the pause menu."
+    },
+    {
+      "es": "En Editar interfaz puedes mover y ajustar el tamaño de los elementos de tu pantalla.",
+      "en": "Use Edit interface to reposition and resize elements on your screen."
+    },
+    {
+      "es": "¿Se interrumpió tu conexión? Usa Copiar motivo para compartir el error exacto con soporte.",
+      "en": "Lost connection? Use Copy reason to share the exact message with support.",
+      "image": "images/loading/galeria-v1.jpg"
+    },
+    {
+      "es": "Abre el inventario y selecciona Atributos para consultar las estadísticas de tu personaje.",
+      "en": "Open your inventory and select Attributes to check your character’s stats."
+    },
+    {
+      "es": "Puedes acceder al mapa desde la columna de accesos del inventario.",
+      "en": "You can open the map from the shortcuts in your inventory."
+    },
+    {
+      "es": "Para consultar tus misiones, abre el inventario y selecciona Misiones.",
+      "en": "Open your inventory and select Quests to review your quests."
+    }
+  ]
+}
