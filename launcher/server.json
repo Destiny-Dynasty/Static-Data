@@ -3,5 +3,8 @@
   "address": "destinydynasty.tatnik.host",
   "port": 25565,
   "autoJoinEnabled": true,
-  "maintenance": true
+  "maintenance": true,
+  "maintenanceMessage": "Servidor en desarrollo. Estamos probando la próxima versión.",
+  "maintenanceStartedAt": "2026-12-28T09:07:33Z",
+  "maintenanceEndsAt": null
 }
